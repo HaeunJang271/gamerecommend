@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0f;
+  --card: #14141f;
+  --accent: #7c3aed;
+  --accent2: #22d3ee;
+  --like: #22c55e;
+  --dislike: #ef4444;
+  --skip: #94a3b8;
+}
+
+body {
+  background: radial-gradient(ellipse 120% 80% at 50% -20%, #1e1b4b 0%, var(--bg) 55%);
+  color: #f1f5f9;
+  min-height: 100dvh;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Safe area for notched phones */
+.safe-pb {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}

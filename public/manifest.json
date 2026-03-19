@@ -1,0 +1,10 @@
+{
+  "name": "Swipe to Find",
+  "short_name": "Swipe to Find",
+  "description": "스와이프로 취향을 모으고 게임을 추천받으세요.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "lang": "ko"
+}
